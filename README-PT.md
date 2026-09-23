@@ -95,6 +95,7 @@ Esta é uma lista de recomendações pessoais para o uso de certas ferramentas n
 - [fintoc.me](https://fintoc.me/) - Compartilha dados de transferência bancária no Chile por meio de uma URL simples.
 - [Fintual](https://fintual.cl/) - Plataforma chilena de investimento automatizado em fundos mútuos e ações, regulada pela CMF.
 - [Racional](https://racional.cl/) - Investimento social chileno a partir de $5.000 em ações e ETFs, com comunidade de investidores.
+- [FeeGuard](https://feeguard.dev/) - Verifica reembolsos e disputas no Stripe Connect para transferências não revertidas, taxas de aplicação não ajustadas e perdas de plataforma não cobertas.
 
 ## 🚀 Produtividade e Comunicação
 
