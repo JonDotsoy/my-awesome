@@ -24,6 +24,7 @@ Esta es una lista de recomendaciones personales para el uso de ciertas herramien
 - [OpenSpec](https://openspec.dev/) - Toolkit SDD que estructura el desarrollo a partir de especificaciones en Markdown antes de implementar, pensado para asistentes de IA.
 - [Skills.sh](https://skills.sh/) - Gestor de paquetes de habilidades modulares para agentes de IA (similar a npm), para extender capacidades como edición de video o interacción con APIs.
 - [Pencil.dev](https://www.pencil.dev/) - Canvas vectorial infinito integrado en el editor de código que convierte diseños en HTML/CSS/React vía MCP.
+- [Kite (kite.new)](https://kite.new/) - Herramienta de diseño que comparten tus agentes de IA y tu equipo: Claude, ChatGPT, Cursor o Codex se conectan por MCP alojado y dibujan capas editables en el mismo archivo, con exportación a HTML/React/Tailwind y plan gratuito.
 - [Zro](https://zro.moonmath.ai/) - Endpoint de inferencia privado de MoonMath.ai con modelos open-weight para agentes de codificación, infraestructura en la UE y compatibilidad de API OpenAI/Anthropic.
 - [REA](https://rea.tools/) - Toolkit de ingeniería inversa que permite a tu agente de código inspeccionar binarios nativos, apps JavaScript/Electron y el comportamiento del navegador para explicar o reconstruir cómo funcionan.
 - [Archify](https://github.com/tt-a1i/archify) - Skill para agentes de código que convierte una idea, plan o repositorio en un diagrama HTML interactivo y autocontenido, con mapas de arquitectura enlazados al código fuente.
