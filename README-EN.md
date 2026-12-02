@@ -24,6 +24,7 @@ This is a list of personal recommendations for using certain tools in daily life
 - [OpenSpec](https://openspec.dev/) - SDD toolkit that structures development from Markdown specifications before implementation, designed for AI assistants.
 - [Skills.sh](https://skills.sh/) - Package manager for modular AI agent skills (like npm), to extend capabilities such as video editing or REST API interaction.
 - [Pencil.dev](https://www.pencil.dev/) - Infinite vector canvas embedded in your code editor that converts designs into HTML/CSS/React via MCP.
+- [Kite (kite.new)](https://kite.new/) - Design tool your AI agents and your team share: Claude, ChatGPT, Cursor or Codex connect via hosted MCP and draw real editable layers in the same file, with HTML/React/Tailwind export and a free plan.
 - [Zro](https://zro.moonmath.ai/) - Private inference endpoint from MoonMath.ai with open-weight models for coding agents, EU-based infrastructure, and OpenAI/Anthropic API compatibility.
 - [REA](https://rea.tools/) - Reverse engineering toolkit that lets your coding agent inspect native binaries, JavaScript/Electron apps, and browser behavior to explain or rebuild how they work.
 - [Archify](https://github.com/tt-a1i/archify) - Skill for coding agents that turns an idea, plan, or repository into a self-contained interactive HTML diagram, with architecture maps linked to the source code.
