@@ -95,6 +95,7 @@ This is a list of personal recommendations for using certain tools in daily life
 - [fintoc.me](https://fintoc.me/) - Shares Chilean bank transfer details via a single simple URL.
 - [Fintual](https://fintual.cl/) - Chilean automated investment platform for mutual funds and stocks, regulated by the CMF.
 - [Racional](https://racional.cl/) - Chilean social investing from $5,000 in stocks and ETFs, with a community of investors.
+- [FeeGuard](https://feeguard.dev/) - Checks Stripe Connect refunds and disputes for unreversed transfers, unadjusted application fees, and uncovered platform losses.
 
 ## 🚀 Productivity and Communication
 
