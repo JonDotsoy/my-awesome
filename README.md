@@ -109,6 +109,7 @@ Esta es una lista de recomendaciones personales para el uso de ciertas herramien
 - [Online Lists Maker](https://onlinelistsmaker.com/) - Creador de listas en línea gratuito para crear y compartir listas al instante sin registro.
 - [Snaply](https://snaply.ai/) - App gratuita para Mac que procesa todo en local, con dictado por voz en cualquier app y grabación de reuniones con notas y tareas organizadas.
 - [Glim](https://github.com/NeoPanic/Glim) - Visor de archivos para macOS, gratuito y de código abierto, que reúne Markdown, código, PDF y datos en un espacio de trabajo con edición básica de texto UTF-8.
+- [AutoCat](https://autocatsol.com/) - Suite gratuita de herramientas de navegador para PDF, imágenes, contraseñas, códigos QR y texto, con un escáner de riesgo de tokens de Solana y sin necesidad de cuenta ni monedero.
 
 ## 🎬 Contenido y Diseño
 
