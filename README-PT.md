@@ -27,6 +27,7 @@ Esta é uma lista de recomendações pessoais para o uso de certas ferramentas n
 - [Zro](https://zro.moonmath.ai/) - Endpoint de inferência privado da MoonMath.ai com modelos open-weight para agentes de codificação, infraestrutura na UE e compatibilidade de API OpenAI/Anthropic.
 - [REA](https://rea.tools/) - Toolkit de engenharia reversa que permite ao seu agente de código inspecionar binários nativos, apps JavaScript/Electron e o comportamento do navegador para explicar ou reconstruir como funcionam.
 - [Archify](https://github.com/tt-a1i/archify) - Skill para agentes de código que transforma uma ideia, plano ou repositório em um diagrama HTML interativo e autocontido, com mapas de arquitetura vinculados ao código-fonte.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Portal multilíngue gratuito com 16 calculadoras clínicas e nutricionais, 5 skills `SKILL.md` e servidor MCP remoto sem autenticação para pesquisa em saúde pública.
 
 **Comparadores de LLMs**
 
