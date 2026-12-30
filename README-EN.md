@@ -109,6 +109,7 @@ This is a list of personal recommendations for using certain tools in daily life
 - [Online Lists Maker](https://onlinelistsmaker.com/) - Free online list maker, create and share lists instantly with no signup.
 - [Snaply](https://snaply.ai/) - Free Mac app that processes everything locally, with voice dictation into any app and meeting recording with organized notes and action items.
 - [Glim](https://github.com/NeoPanic/Glim) - Free, MIT-licensed macOS file viewer for Markdown, source code, PDF and data in one workspace, with basic UTF-8 text editing.
+- [Folia for Mac](https://www.foliapad.com/) - Markdown editor sold as a one-time purchase that lets you keep a note above other apps while you write.
 
 ## 🎬 Content and Design
 
